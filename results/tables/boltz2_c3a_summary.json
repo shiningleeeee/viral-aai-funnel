@@ -1,0 +1,133 @@
+{
+  "EBV_gHgLgp42_notpl": {
+    "raw_best": 0.6667,
+    "raw_mean": 0.5556,
+    "min_pae": 0.6667,
+    "d_gfp_iptm": 0.7778,
+    "d_bsa_iptm": 0.5556,
+    "d_dual_iptm": 0.7778,
+    "d_gfp_pae": 0.7778,
+    "d_bsa_pae": 0.5556,
+    "mean_ipde": 2.0
+  },
+  "EBV_EBNA1_380_641": {
+    "raw_best": 0.5,
+    "d_gfp_iptm": 1.0,
+    "d_bsa_iptm": 0.5,
+    "d_gfp_pae": 1.0
+  },
+  "C1_24": {
+    "iptm_best": {
+      "pool": 0.5556,
+      "post": 0.6333,
+      "macro": 0.5833
+    },
+    "d_gfp_i": {
+      "pool": 0.6944,
+      "post": 0.75,
+      "macro": 0.7674
+    },
+    "d_bsa_i": {
+      "pool": 0.4722,
+      "post": 0.5417,
+      "macro": 0.5243
+    },
+    "d_dual_i": {
+      "pool": 0.5833,
+      "post": 0.65,
+      "macro": 0.5521
+    },
+    "d_gfp_im": {
+      "pool": 0.6806,
+      "post": 0.725,
+      "macro": 0.7205
+    },
+    "d_bsa_im": {
+      "pool": 0.5,
+      "post": 0.5667,
+      "macro": 0.4774
+    },
+    "d_dual_im": {
+      "pool": 0.5972,
+      "post": 0.6417,
+      "macro": 0.6458
+    },
+    "top10_pae_best": {
+      "pool": 0.5764,
+      "post": 0.6583,
+      "macro": 0.6111
+    },
+    "d_gfp_p": {
+      "pool": 0.7292,
+      "post": 0.7917,
+      "macro": 0.7951
+    },
+    "d_bsa_p": {
+      "pool": 0.5069,
+      "post": 0.5833,
+      "macro": 0.5243
+    },
+    "d_dual_p": {
+      "pool": 0.5833,
+      "post": 0.65,
+      "macro": 0.5677
+    }
+  },
+  "C2_20": {
+    "iptm_best": {
+      "pool": 0.54,
+      "post": 0.625,
+      "macro": 0.5625
+    },
+    "d_gfp_i": {
+      "pool": 0.59,
+      "post": 0.6625,
+      "macro": 0.6319
+    },
+    "d_bsa_i": {
+      "pool": 0.42,
+      "post": 0.5125,
+      "macro": 0.3264
+    },
+    "d_dual_i": {
+      "pool": 0.51,
+      "post": 0.5875,
+      "macro": 0.5741
+    },
+    "d_gfp_im": {
+      "pool": 0.61,
+      "post": 0.7,
+      "macro": 0.706
+    },
+    "d_bsa_im": {
+      "pool": 0.51,
+      "post": 0.6,
+      "macro": 0.5532
+    },
+    "d_dual_im": {
+      "pool": 0.51,
+      "post": 0.5875,
+      "macro": 0.5278
+    },
+    "top10_pae_best": {
+      "pool": 0.57,
+      "post": 0.625,
+      "macro": 0.5463
+    },
+    "d_gfp_p": {
+      "pool": 0.62,
+      "post": 0.675,
+      "macro": 0.6944
+    },
+    "d_bsa_p": {
+      "pool": 0.45,
+      "post": 0.5125,
+      "macro": 0.4213
+    },
+    "d_dual_p": {
+      "pool": 0.55,
+      "post": 0.625,
+      "macro": 0.6157
+    }
+  }
+}

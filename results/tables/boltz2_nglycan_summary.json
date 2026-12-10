@@ -1,0 +1,14 @@
+{
+  "EBV_gp350_gly": {
+    "base_raw_best": 0.68,
+    "gly_best": 0.48,
+    "gly_mean": 0.42,
+    "gly_neg_pae": 0.44
+  },
+  "EBV_gHgL_gly": {
+    "base_raw_best": 0.8889,
+    "gly_best": 0.6667,
+    "gly_mean": 0.6667,
+    "gly_neg_pae": 0.6667
+  }
+}

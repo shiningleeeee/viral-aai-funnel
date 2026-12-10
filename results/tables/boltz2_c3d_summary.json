@@ -1,0 +1,26 @@
+{
+  "EBV_gB_D34_tri": {
+    "n_dom": 8,
+    "auroc_all_domneg_best": 0.4667,
+    "auroc_all_domneg_mean": 0.2667,
+    "auroc_vs_xvir_best": 0.4167,
+    "auroc_vs_xvir_mean": 0.25,
+    "auroc_vs_xvir_pae": 0.4167,
+    "mean_trimer_cde": 0.912
+  },
+  "EBV_gB_D1_tri": {
+    "n_dom": 6,
+    "auroc_all_domneg_best": 1.0,
+    "auroc_all_domneg_mean": 1.0,
+    "auroc_vs_xvir_best": 1.0,
+    "auroc_vs_xvir_mean": 1.0,
+    "auroc_vs_xvir_pae": 1.0,
+    "mean_trimer_cde": 0.332
+  },
+  "COMBINED_2DOM_MAX_8": {
+    "best": 0.5,
+    "mean": 0.4375,
+    "pae": 0.5,
+    "post_best": 0.375
+  }
+}

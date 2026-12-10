@@ -1,0 +1,6 @@
+# Portable Stage-2a Boltz-2.2.1 environment (Python 3.11, keep isolated from Stage-1 & Chai-1)
+# Install PyTorch matching your CUDA driver first if needed.
+# Exact RTX 4090 snapshot: requirements/freeze_boltz.txt
+boltz==2.2.1
+gemmi>=0.6.5
+pyyaml>=6.0

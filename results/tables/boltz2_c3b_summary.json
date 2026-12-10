@@ -1,0 +1,10 @@
+{
+  "n": 6,
+  "raw_best": 0.7778,
+  "raw_mean": 0.6667,
+  "min_pae": 0.6667,
+  "d_gfp_iptm": 0.6667,
+  "d_gfp_iptm_m": 0.6667,
+  "d_gfp_pae": 0.6667,
+  "mean_trimer_cde_iptm": 0.295
+}

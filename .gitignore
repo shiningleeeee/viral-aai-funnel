@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+.venv/
+venv*/
+
+# OS / Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Private / Sensitive data (NEVER commit!)
+blind_test*/
+private*/
+.env
+*.key
+*.pem
+
+# Raster image guard (this repository uses pure-vector .svg figures ONLY)
+*.png
+*.jpg
+*.jpeg
+
+# Heavy run outputs, caches, MSAs & logs
+logs/
+runs/
+data/cache/
+data/raw/
+boltz_results_*/
+boltz_out/
+chai1_out/
+*.a3m
+*.h5
+*.tar.gz
+*.zip
+*.part
+*.download_tmp_*
+
+# --- Stage-1 Checkpoints (13 files, 9.2-14 MB each, 165 MB total; ALL < 100 MB limit) ---
+# Default: ignored so `git push` is ~15 MB (upload checkpoints_v3.tar.gz as a GitHub Release asset).
+# To commit the 13 v3 checkpoints directly into Git, comment out the line below:
+checkpoints/*.pt

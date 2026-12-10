@@ -1,0 +1,26 @@
+{
+  "train_pos_sabdab_only": 1546,
+  "train_pos_strict": 4379,
+  "train_pos_strict_with_epitope": 1542,
+  "train_pos_family": 4439,
+  "train_pos_family_plus_close": 4439,
+  "pool_family_herpes_alpha": 60,
+  "pool_close_homolog": 0,
+  "val_bal_total": 1158,
+  "test_bal_total": 1166,
+  "test_sabdab_bal_total": 402,
+  "test_ab_deg_exact_match_pct": 100.0,
+  "test_ag_deg_exact_match_pct": 100.0,
+  "ebv_chik_pos_total": 46,
+  "ebv_chik_breakdown": {
+    "target_CHIKV_E3E2E1": 17,
+    "target_EBV_gHgL": 13,
+    "target_EBV_gp350": 5,
+    "target_EBV_gp42": 5,
+    "target_EBV_gB": 4,
+    "target_EBV_EBNA1": 2
+  },
+  "unique_vh_all": 4670,
+  "unique_vl_all": 4571,
+  "unique_ag_chains_all": 3427
+}

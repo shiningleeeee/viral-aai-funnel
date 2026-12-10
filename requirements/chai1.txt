@@ -1,0 +1,30 @@
+# Portable Stage-2b optional Chai-1 v2 environment (Python 3.11, isolated venv)
+# Exact RTX 4090 snapshot: requirements/freeze_chai1.txt
+# NOTE: Pinning pandas<3 avoids the pandas 3.0 groupby regression in chai_lab==0.6.1
+#       (src/viral_aai/run_chai1.py also includes an in-process monkey-patch for pandas>=3).
+chai_lab==0.6.1
+pandera==0.20.4
+pydantic==2.10.6
+pydantic-core==2.27.2
+multimethod==1.10
+pandas>=2.1,<3.0
+numpy>=1.26,<2.0
+pyarrow==18.1.0
+biopython>=1.83
+gemmi>=0.6.5
+wrapt>=1.16
+matplotlib>=3.8
+antipickle>=0.2.0
+beartype>=0.18.0
+jaxtyping>=0.2.30
+wadler-lindig>=0.1.3
+tmtools>=0.1.1
+typer-slim>=0.12.0
+typing-inspect>=0.9.0
+mypy-extensions>=1.0.0
+typeguard>=4.2.0
+annotated-types>=0.6.0
+modelcif>=1.0
+ihm>=1.0
+filelock>=3.12
+requests>=2.31

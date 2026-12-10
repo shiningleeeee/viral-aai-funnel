@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "viral-aai-funnel: Two-Stage Viral Antibody-Antigen Screening Funnel"
+message: "If you use this software or benchmark results, please cite this repository and the upstream models (ESM-2, IgBert, Boltz-2, Chai-1)."
+type: software
+date-released: 2026-12-08
+license: MIT
+keywords:
+  - antibody-antigen interaction
+  - EBV
+  - CHIKV
+  - Boltz-2
+  - Chai-1
+  - protein co-folding
+  - epitope mapping
+repository-code: "https://github.com/shiningleeeee/viral-aai-funnel"
+authors:
+  - family-names: "Li"
+    given-names: "Xiang"
+    alias: "shiningleeeee"

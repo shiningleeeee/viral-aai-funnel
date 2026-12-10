@@ -1,0 +1,44 @@
+{
+  "absci_ag_max_id": {
+    "azgp1-a": 0.397,
+    "chi3l2": 0.0,
+    "il36ra": 1.0
+  },
+  "absci_ab_median_id": 0.889,
+  "abbd_ag_max_id": {
+    "1n8z": 1.0,
+    "4fqi": 1.0
+  },
+  "abbd_ab_median_id": 0.952,
+  "ebv_chik_ag_max_id_vs_strict": {
+    "EBV_gB_c0": 0.294,
+    "EBV_gH_gL_c0": 0.254,
+    "EBV_gH_gL_c1": 0.0,
+    "EBV_gp42_c0": 0.0,
+    "EBV_gp350_c0": 0.0,
+    "EBV_EBNA1_noGAr_c0": 0.0,
+    "EBV_EBNA1_noGAr_c1": 0.0,
+    "CHIKV_E3_E2_E1_c0": 0.0,
+    "CHIKV_E3_E2_E1_c1": 0.0,
+    "CHIKV_E3_E2_E1_c2": 0.0
+  },
+  "ebv_chik_ag_max_id_vs_family": {
+    "EBV_gB_c0": 0.324,
+    "EBV_gH_gL_c0": 0.256,
+    "EBV_gH_gL_c1": 0.0,
+    "EBV_gp42_c0": 0.0,
+    "EBV_gp350_c0": 0.0,
+    "EBV_EBNA1_noGAr_c0": 0.0,
+    "EBV_EBNA1_noGAr_c1": 0.0,
+    "CHIKV_E3_E2_E1_c0": 0.0,
+    "CHIKV_E3_E2_E1_c1": 0.415,
+    "CHIKV_E3_E2_E1_c2": 0.545
+  },
+  "epitope_specificity": {
+    "n_structs": 33,
+    "mean_auc_matched_ab": 0.6338,
+    "mean_auc_wrong_ab": 0.6343,
+    "delta_ab_specificity": -0.0005,
+    "mean_auc_intrinsic_surf": 0.6319
+  }
+}

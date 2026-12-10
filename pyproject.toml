@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "viral-aai-funnel"
+version = "0.1.0"
+description = "100% open-source two-stage viral antibody-antigen screening funnel (paired IgBert + ESM-2 -> Boltz-2.2.1 / Chai-1 v2)"
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [{ name = "Xiang Li" }]
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26",
+    "pandas>=2.1",
+    "scipy>=1.11",
+    "scikit-learn>=1.4",
+    "gemmi>=0.6.5",
+    "biopython>=1.83",
+    "pyarrow>=17.0",
+    "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+stage1 = ["torch>=2.2", "transformers>=4.40", "h5py>=3.10", "einops>=0.7", "matplotlib>=3.8", "seaborn>=0.13"]
+dev = ["pytest>=8.0", "ruff>=0.6"]
+
+[project.urls]
+Homepage = "https://github.com/shiningleeeee/viral-aai-funnel"
+Repository = "https://github.com/shiningleeeee/viral-aai-funnel"
+
+[project.scripts]
+viral-aai-predict = "viral_aai.predict_v3:main"
+viral-aai-chai1 = "viral_aai.run_chai1:main"
+viral-aai-finetune = "viral_aai.finetune_fewshot:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v"
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"

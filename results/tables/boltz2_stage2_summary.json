@@ -1,0 +1,48 @@
+{
+  "CHIKV_E2E1": {
+    "n_pos": 3,
+    "n_neg": 3,
+    "auroc_ab_ag_iptm_best": 0.4444,
+    "auroc_ab_ag_iptm_mean": 0.4444,
+    "auroc_post_cutoff_only": 0.4444,
+    "auroc_global_iptm_naive": 0.4444,
+    "auroc_neg_ipde": 0.4444,
+    "pos_mean_iptm": 0.4925,
+    "neg_mean_iptm": 0.5509
+  },
+  "EBV_EBNA1": {
+    "n_pos": 2,
+    "n_neg": 2,
+    "auroc_ab_ag_iptm_best": 0.5,
+    "auroc_ab_ag_iptm_mean": 0.5,
+    "auroc_post_cutoff_only": 0.5,
+    "auroc_global_iptm_naive": 0.5,
+    "auroc_neg_ipde": 0.5,
+    "pos_mean_iptm": 0.6546,
+    "neg_mean_iptm": 0.7176
+  },
+  "EBV_gB": {
+    "n_pos": 4,
+    "n_neg": 4,
+    "auroc_ab_ag_iptm_best": 0.5,
+    "auroc_ab_ag_iptm_mean": 0.5,
+    "auroc_post_cutoff_only": 0.625,
+    "auroc_global_iptm_naive": 0.5,
+    "auroc_neg_ipde": 0.4375,
+    "pos_mean_iptm": 0.4348,
+    "neg_mean_iptm": 0.3809
+  },
+  "EBV_gHgL": {
+    "n_pos": 3,
+    "n_neg": 3,
+    "auroc_ab_ag_iptm_best": 0.8889,
+    "auroc_ab_ag_iptm_mean": 0.7778,
+    "auroc_post_cutoff_only": 0.8889,
+    "auroc_global_iptm_naive": 0.8889,
+    "auroc_neg_ipde": 0.8889,
+    "pos_mean_iptm": 0.8824,
+    "neg_mean_iptm": 0.72
+  },
+  "OVERALL_ALL": 0.5556,
+  "OVERALL_POST_CUTOFF_ONLY": 0.6333
+}

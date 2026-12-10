@@ -1,0 +1,100 @@
+{
+  "EBV_gB_tpl": {
+    "n": 8,
+    "c1_raw": 0.5,
+    "c1_dgfp": 0.625,
+    "c1_post_raw": 0.625,
+    "c1_post_dgfp": 0.75,
+    "c2_best": 0.6875,
+    "c2_mean": 0.625,
+    "c2_post_only": 0.875,
+    "c2_dgfp_best": 0.5625,
+    "c2_dgfp_mean": 0.5625,
+    "c2_post_dgfp_best": 0.5,
+    "c2_post_dgfp_mean": 0.5,
+    "c2_neg_ipde": 0.5625,
+    "c1_mean_ipde": 7.56,
+    "c2_mean_ipde": 9.46
+  },
+  "EBV_gHgLgp42_tpl": {
+    "n": 6,
+    "c1_raw": 0.8889,
+    "c1_dgfp": 1.0,
+    "c1_post_raw": 0.8889,
+    "c1_post_dgfp": 1.0,
+    "c2_best": 0.6667,
+    "c2_mean": 0.7778,
+    "c2_post_only": 0.6667,
+    "c2_dgfp_best": 1.0,
+    "c2_dgfp_mean": 1.0,
+    "c2_post_dgfp_best": 1.0,
+    "c2_post_dgfp_mean": 1.0,
+    "c2_neg_ipde": 0.6667,
+    "c1_mean_ipde": 1.72,
+    "c2_mean_ipde": 3.6
+  },
+  "CHIKV_E3E2E1_tpl": {
+    "n": 6,
+    "c1_raw": 0.4444,
+    "c1_dgfp": 0.4444,
+    "c1_post_raw": 0.4444,
+    "c1_post_dgfp": 0.4444,
+    "c2_best": 0.3333,
+    "c2_mean": 0.3333,
+    "c2_post_only": 0.3333,
+    "c2_dgfp_best": 0.3333,
+    "c2_dgfp_mean": 0.5556,
+    "c2_post_dgfp_best": 0.3333,
+    "c2_post_dgfp_mean": 0.5556,
+    "c2_neg_ipde": 0.3333,
+    "c1_mean_ipde": 2.71,
+    "c2_mean_ipde": 3.06
+  },
+  "EBV_EBNA1_c1": {
+    "n": 4,
+    "c1_raw": 0.5,
+    "c1_dgfp": 1.0
+  },
+  "C1_OVERALL_24": {
+    "raw_best": 0.5556,
+    "delta_gfp_best": 0.6944,
+    "post22_raw_best": 0.6333,
+    "post22_delta_gfp_best": 0.75,
+    "macro_panel_raw": 0.5833,
+    "macro_panel_dgfp": 0.7673
+  },
+  "C2_OVERALL_20": {
+    "n": 20,
+    "raw_best": 0.54,
+    "raw_mean": 0.56,
+    "post_only": 0.625,
+    "post_only_mean": 0.65,
+    "delta_gfp_best": 0.59,
+    "delta_gfp_mean": 0.61,
+    "post_delta_gfp_best": 0.6625,
+    "post_delta_gfp_mean": 0.7,
+    "delta_xpanel_n": 15,
+    "delta_xpanel": 0.58,
+    "macro_panel_raw": 0.5625,
+    "macro_panel_dgfp_best": 0.6319,
+    "macro_panel_dgfp_mean": 0.706
+  },
+  "C2_PLUS_EBNA1_24": {
+    "raw_best": 0.5139,
+    "delta_gfp_best": 0.6528,
+    "delta_gfp_mean": 0.6875,
+    "post22_raw_best": 0.5833,
+    "post22_delta_gfp_best": 0.725,
+    "post22_delta_gfp_mean": 0.7667,
+    "macro4_raw": 0.5469,
+    "macro4_dgfp_best": 0.7239,
+    "macro4_dgfp_mean": 0.7795
+  },
+  "TWO_STAGE_S1_PLUS_C1_DGFP_24": {
+    "s1_col": "v3_hybrid_prob",
+    "s1_only_24": 0.5903,
+    "c1_dgfp_only_24": 0.6944,
+    "equal_rank_blend_24": 0.6979,
+    "equal_rank_blend_post22": 0.7958
+  }
+}
